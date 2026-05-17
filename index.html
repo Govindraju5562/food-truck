@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StreetBite Food Truck</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .hero-bg {
+      background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-black text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-yellow-400">
+        StreetBite
+      </h1>
+
+      <div class="space-x-6 hidden md:block">
+        <a href="#home" class="hover:text-yellow-400">Home</a>
+        <a href="#menu" class="hover:text-yellow-400">Menu</a>
+        <a href="#about" class="hover:text-yellow-400">About</a>
+        <a href="#contact" class="hover:text-yellow-400">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white">
+    <div class="bg-black/60 p-10 rounded-2xl max-w-2xl">
+      <h2 class="text-5xl font-bold mb-6">
+        Fresh Food on Wheels
+      </h2>
+
+      <p class="text-lg mb-8">
+        Burgers, tacos, fries, and refreshing drinks served hot and fast.
+      </p>
+
+      <a href="#menu"
+         class="bg-yellow-400 text-black px-8 py-3 rounded-full font-bold hover:bg-yellow-300 transition">
+         Explore Menu
+      </a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+
+      <h2 class="text-4xl font-bold text-center mb-14">
+        Popular Menu
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Card 1 -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+               class="h-60 w-full object-cover"/>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">
+              Classic Burger
+            </h3>
+
+            <p class="text-gray-600 mb-4">
+              Juicy grilled burger with cheese and crispy fries.
+            </p>
+
+            <span class="text-yellow-500 font-bold text-xl">
+              ₹199
+            </span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition">
+          <img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85"
+               class="h-60 w-full object-cover"/>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">
+              Mexican Tacos
+            </h3>
+
+            <p class="text-gray-600 mb-4">
+              Spicy tacos loaded with fresh veggies and chicken.
+            </p>
+
+            <span class="text-yellow-500 font-bold text-xl">
+              ₹149
+            </span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
+               class="h-60 w-full object-cover"/>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">
+              Loaded Fries
+            </h3>
+
+            <p class="text-gray-600 mb-4">
+              Crispy fries topped with cheese, sauces, and herbs.
+            </p>
+
+            <span class="text-yellow-500 font-bold text-xl">
+              ₹129
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-black text-white py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+
+      <h2 class="text-4xl font-bold mb-8">
+        About Us
+      </h2>
+
+      <p class="text-lg leading-8 text-gray-300">
+        StreetBite Food Truck serves fresh and tasty street food with high quality ingredients.
+        Our mission is simple — fast service, amazing taste, and affordable prices.
+        We travel across the city bringing restaurant-quality food directly to people.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl p-10">
+
+      <h2 class="text-4xl font-bold text-center mb-10">
+        Contact Us
+      </h2>
+
+      <form class="space-y-6">
+
+        <input type="text"
+               placeholder="Your Name"
+               class="w-full border border-gray-300 rounded-lg p-4 focus:outline-none focus:ring-2 focus:ring-yellow-400"/>
+
+        <input type="email"
+               placeholder="Your Email"
+               class="w-full border border-gray-300 rounded-lg p-4 focus:outline-none focus:ring-2 focus:ring-yellow-400"/>
+
+        <textarea rows="5"
+                  placeholder="Your Message"
+                  class="w-full border border-gray-300 rounded-lg p-4 focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+
+        <button type="submit"
+                class="bg-black text-white px-8 py-4 rounded-lg hover:bg-gray-800 transition w-full">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-400 text-center py-6">
+    © 2026 StreetBite Food Truck. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
